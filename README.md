@@ -12,8 +12,11 @@ Nous allons créer un système de gestion de véhicules dans un parc automobile.
 ### Question 1 : Création de la classe de base Vehicle
 
 **Objectifs :**
+> 📄 **[Document de travail Google Docs](https://docs.google.com/document/d/1j79PqKhZW9rhEVIi-uTt8_5FHOPBRfJYXrloIj0vu8M/edit?usp=sharing)** - 00 Introduction à la Programmation Orientée Objet (POO) en Python
 1. Créez une classe `Vehicle` avec les attributs `brand`, `model`, et `year`
+> 📄 **[Document de travail Google Docs](https://docs.google.com/document/d/1t5jCSMvBjgq_nNrhvkPJEgL0qexhxepStkzNQ9kuppc/edit?usp=sharing)** - 02 constructeur et destucteur
 2. Utilisez un constructeur pour initialiser ces attributs
+> 📄 **[Document de travail Google Docs](https://docs.google.com/document/d/115MzWg4HRauljg6cvYSyjNcr7KFtFsFp4YvZQV_QD4Y/edit?usp=sharing)** - 01 Encapsulation en Python
 3. Ajoutez des méthodes pour obtenir (get) et modifier (set) les attributs (encapsulation)
 
 **Concepts abordés :**
@@ -26,7 +29,7 @@ Nous allons créer un système de gestion de véhicules dans un parc automobile.
 ## 🧬 Partie 2 : Héritage
 
 ### Question 2 : Création de sous-classes
-
+> 📄 **[Document de travail Google Docs](https://docs.google.com/document/d/1rOW7BnBEz9g3K5I9I7IZDtixBI8BolCDc13-q2BGFrY/edit?usp=sharing)** - 03 Héritage en Python
 **Objectifs :**
 1. Créez une sous-classe `Car` qui hérite de `Vehicle` et ajoute un attribut spécifique `number_of_doors`
 2. Créez une sous-classe `Motorcycle` qui hérite de `Vehicle` et ajoute un attribut spécifique `has_sidecar`
@@ -37,6 +40,7 @@ Nous allons créer un système de gestion de véhicules dans un parc automobile.
 - ✅ Attributs spécifiques aux sous-classes
 
 ---
+> 📄 **[Document de travail Google Docs](https://docs.google.com/document/d/17YWP1wXa0gWXeWKb_jg7iVwW8iF1bfI5IVV19sbsyLY/edit?usp=sharing)** - 04 Polymorphisme
 
 ## 🔄 Partie 3 : Polymorphisme
 
@@ -51,6 +55,8 @@ Nous allons créer un système de gestion de véhicules dans un parc automobile.
 - ✅ Comportements spécifiques par type
 
 ---
+
+> 📄 **[Document de travail Google Docs](https://docs.google.com/document/d/1ZSo1_A_X3eAbF--_HU_b-Hthwp_qWUvHp2qTy_xCoZ4/edit?usp=sharing)** - 05 Composition et agrégation
 
 ## 🔧 Partie 4 : Composition
 
